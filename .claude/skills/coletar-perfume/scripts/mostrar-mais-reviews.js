@@ -1,0 +1,1 @@
+(() => { const botoes = [...document.querySelectorAll('button')].filter(e => /^Show more$/.test(e.textContent.trim())); let cliques = 0; botoes.forEach(b => { if (b.offsetParent !== null) { b.click(); cliques++; } }); return String(cliques); })()

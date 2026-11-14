@@ -9,6 +9,9 @@ Guia e oráculo da minha coleção de perfumes. Registra o que eu tenho, avalia 
 | Ver o que eu tenho | [colecao/README.md](colecao/README.md) |
 | Saber o que a coleção tem e o que falta | [analise/avaliacao-da-colecao.md](analise/avaliacao-da-colecao.md) |
 | Decidir os próximos 2 perfumes | [analise/proximas-compras.md](analise/proximas-compras.md) |
+| Ver a linha Natura Homem inteira (29 perfumes, 13/11/2026) | [analise/natura-linha-homem.md](analise/natura-linha-homem.md) |
+| Ver a linha Granado Vintage (57 perfumes, 13/11/2026) | [analise/granado-linha-vintage.md](analise/granado-linha-vintage.md) |
+| Ver o catálogo completo da Natura e a recomendação por ocasião (240 perfumes, 13/11/2026) | [analise/natura-catalogo-completo.md](analise/natura-catalogo-completo.md) |
 | Conferir ou corrigir o que o oráculo sabe de mim | [perfil/perfil-do-usuario.md](perfil/perfil-do-usuario.md) |
 | Entender como cada perfume é classificado | [referencias/metodo-de-classificacao.md](referencias/metodo-de-classificacao.md) |
 
