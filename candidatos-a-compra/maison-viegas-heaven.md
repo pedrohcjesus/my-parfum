@@ -11,7 +11,7 @@
 | Marca | Maison Viegas (Brasil) |
 | Lançamento | 2021 |
 | Concentração | Não informada |
-| Preço no Brasil | **R$ 252,86 a R$ 256,58 no Mercado Livre** (o de R$ 256,58 é da Zayen Perfumaria, MercadoLíder, +1.000 vendas), em 07/11/2026. O preço de R$ 129 do site da marca não aparece no Mercado Livre. Detalhes em [compras-mercado-livre.md](../analise/compras-mercado-livre.md). |
+| Preço no Brasil | **R$ 252,86 a R$ 256,58 no Mercado Livre** (o de R$ 256,58 é da Zayen Perfumaria, MercadoLíder, +1.000 vendas), em 07/11/2026. O preço de R$ 129 do site da marca não aparece no Mercado Livre. Detalhes em [compras-mercado-livre.md](../analises/de-compras/compras-mercado-livre.md). |
 | Fragrantica | [Heaven](https://www.fragrantica.com/perfume/Maison-Viegas/Heaven-100398.html) · nota **4,46** com 1.250 votos |
 
 ## Pirâmide e acordes (Confirmado)

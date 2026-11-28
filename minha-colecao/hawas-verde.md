@@ -73,4 +73,4 @@ Xerjoff **Torino21** (364 votos) · Aromatix x French Avenue **Platine Blanc** (
 
 ## Papel na coleção
 
-É o perfume de **calor intenso e verde-mentolado**. Sobrepõe-se ao Zaad Expedition e ao Rosmarino da Phebo (ver [matriz de sobreposição](../analise/avaliacao-da-colecao.md)).
+É o perfume de **calor intenso e verde-mentolado**. Sobrepõe-se ao Zaad Expedition e ao Rosmarino da Phebo (ver [matriz de sobreposição](../analises/da-colecao/avaliacao-da-colecao.md)).

@@ -11,7 +11,7 @@
 | Marca | Natura (Brasil), linha Homem |
 | Lançamento | 2016 (primeiro Deo Parfum da linha Homem) |
 | Perfumistas | Verônica Kato e Clement Gavarry |
-| Preço no Brasil | **R$ 156,51 no Mercado Livre** (JLCOSMETICS, MercadoLíder, +10 mil vendas, frete grátis), em 07/11/2026. Natura: R$ 244,90. Detalhes em [compras-mercado-livre.md](../analise/compras-mercado-livre.md). |
+| Preço no Brasil | **R$ 156,51 no Mercado Livre** (JLCOSMETICS, MercadoLíder, +10 mil vendas, frete grátis), em 07/11/2026. Natura: R$ 244,90. Detalhes em [compras-mercado-livre.md](../analises/de-compras/compras-mercado-livre.md). |
 | Fragrantica | [Homem Essence](https://www.fragrantica.com/perfume/Natura/Homem-Essence-40309.html) · nota **4,38** com 3.187 votos |
 
 ## Pirâmide e acordes (Confirmado)

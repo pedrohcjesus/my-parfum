@@ -60,7 +60,7 @@ O par que você planejou é o **mais parecido entre si** (0,68) e o mais fraco e
 
 > *Primeira análise, feita antes de você definir o critério de alta fixação e projeção. Veja a [seção anterior](#critério-atualizado-alta-fixação-e-alta-projeção), que a atualiza.*
 
-Você listou **Natura Homem Essence, Khadlaj Shiyaaka Snow, Natura Essencial Único e Maison Viegas Heaven**, e quer comprar dois. Avaliei os quatro com o seu [perfil](../perfil/perfil-do-usuario.md): teto de R$ 300, projeção forte, 65% calor e 35% frio, e Fervo "doce no limite".
+Você listou **Natura Homem Essence, Khadlaj Shiyaaka Snow, Natura Essencial Único e Maison Viegas Heaven**, e quer comprar dois. Avaliei os quatro com o seu [perfil](../../meu-perfil-de-gosto/perfil-do-usuario.md): teto de R$ 300, projeção forte, 65% calor e 35% frio, e Fervo "doce no limite".
 
 | | Homem Essence | Heaven | Essencial Único | Shiyaaka Snow |
 |---|:-:|:-:|:-:|:-:|
@@ -72,7 +72,7 @@ Você listou **Natura Homem Essence, Khadlaj Shiyaaka Snow, Natura Essencial Ún
 | Calor / frio | 43 / 57 | 73 / 27 | 15 / 85 | 77 / 23 |
 | Aprovação / rejeição | **89% / 3%** | 88% / 5% | 87% / 6% | 72% / 13% |
 | Preço (indicativo) | R$ 159–245 | R$ 129–340 | R$ 258 | R$ 266–340 |
-| Ficha | [abrir](../candidatos/natura-homem-essence.md) | [abrir](../candidatos/maison-viegas-heaven.md) | [abrir](../candidatos/natura-essencial-unico.md) | [abrir](../candidatos/khadlaj-shiyaaka-snow.md) |
+| Ficha | [abrir](../../candidatos-a-compra/natura-homem-essence.md) | [abrir](../../candidatos-a-compra/maison-viegas-heaven.md) | [abrir](../../candidatos-a-compra/natura-essencial-unico.md) | [abrir](../../candidatos-a-compra/khadlaj-shiyaaka-snow.md) |
 
 \* O 0,81 do Homem Essence é inflado: o Rosmarino tem só 6 acordes, todos genéricos. Os papéis são bem diferentes (colônia leve de 3h contra amadeirado-âmbar de 7h).
 
@@ -102,12 +102,12 @@ Você listou **Natura Homem Essence, Khadlaj Shiyaaka Snow, Natura Essencial Ún
 
 ## Noite quente: o que a busca encontrou
 
-Critério: **calor e noite altos nos votos**, projeção forte, até R$ 300, aprovação alta e pouca semelhança com o que você tem. Comparei 9 perfumes com os mesmos dados do Fragrantica. [Fichas dos dois mais relevantes](../candidatos/).
+Critério: **calor e noite altos nos votos**, projeção forte, até R$ 300, aprovação alta e pouca semelhança com o que você tem. Comparei 9 perfumes com os mesmos dados do Fragrantica. [Fichas dos dois mais relevantes](../../candidatos-a-compra/).
 
 | Perfume | Calor | Noite | Projeção forte | Aprov. / Rej. | Semelh. máx. | Preço (R$) | Decisão |
 |---|:-:|:-:|:-:|:-:|:-:|---|---|
-| Rasasi **Hawas for Him** | **77%** | 31% | **62%** | 84% / 6% | **0,54** | 101–269 | **Testar antes** ([ficha](../candidatos/rasasi-hawas-for-him.md)) |
-| Afnan **9PM** | 29% | **69%** | 61% | 85% / 6% | 0,44 | 111–311 | Pular, é de frio e muito doce ([ficha](../candidatos/afnan-9pm.md)) |
+| Rasasi **Hawas for Him** | **77%** | 31% | **62%** | 84% / 6% | **0,54** | 101–269 | **Testar antes** ([ficha](../../candidatos-a-compra/rasasi-hawas-for-him.md)) |
+| Afnan **9PM** | 29% | **69%** | 61% | 85% / 6% | 0,44 | 111–311 | Pular, é de frio e muito doce ([ficha](../../candidatos-a-compra/afnan-9pm.md)) |
 | Versace **Eros** | 50% | **55%** | 46% | 79% / 12% | 0,77 | **379–645** | Pular, acima do teto |
 | Dior **Sauvage** | 55% | 48% | 53% | 70% / 19% | 0,84 | não verificado | Pular, repete e 19% rejeitam |
 | Azzaro **Wanted** | 49% | 47% | 45% | 75% / 16% | 0,85 | não verificado | Pular, repete |
@@ -169,7 +169,7 @@ Compre **Homem Essence, Heaven e Essencial Único**, nessa ordem, e **pule o Shi
 
 ## O que a coleção está pedindo
 
-Resumo da [avaliação da coleção](avaliacao-da-colecao.md), em ordem de importância:
+Resumo da [avaliação da coleção](../da-colecao/avaliacao-da-colecao.md), em ordem de importância:
 
 1. **Noite quente** (encontro, jantar, festa em dia de calor). É a maior lacuna.
 2. **Um segundo frio, mais seco** (o frio é 35% do ano; o Fervo é o único e é doce no limite para você).
@@ -204,7 +204,7 @@ Semelhança entre os acordes principais (0 a 1), calculada pela porcentagem de c
 
 ## Triagem preliminar: 8 perfumes de exemplo
 
-> ⚠️ **Isto é uma amostra para calibrar a régua, não uma recomendação de compra.** Usei só acordes e votos do Fragrantica. **Não li as reviews destes candidatos** e **não verifiquei preços em reais**. Os dados completos estão em [dados/fragrantica/candidatos/](../dados/fragrantica/candidatos/).
+> ⚠️ **Isto é uma amostra para calibrar a régua, não uma recomendação de compra.** Usei só acordes e votos do Fragrantica. **Não li as reviews destes candidatos** e **não verifiquei preços em reais**. Os dados completos estão em [dados/fragrantica/candidatos/](../../dados/fragrantica/candidatos/).
 
 Semelhança de acordes com cada perfume seu (Verde / Black / Zaad / Fervo / Rosmarino):
 
@@ -248,4 +248,4 @@ Diga "quero avaliar o **[perfume]**" (com a versão: EDT, EDP, flanker). O orác
 2. Calcular a semelhança com cada perfume da coleção e com os outros candidatos.
 3. Aplicar as 7 perguntas e dar um veredito: **Comprar**, **Testar antes** ou **Pular**.
 4. Dizer qual ocasião resolve, como usar e como testar com decant.
-5. Salvar a ficha em `candidatos/` e os dados em `dados/fragrantica/candidatos/`.
+5. Salvar a ficha em `candidatos-a-compra/` e os dados em `dados/fragrantica/candidatos/`.

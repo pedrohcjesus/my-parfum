@@ -10,7 +10,7 @@
 |---|---|
 | Marca | Rasasi (árabe, Dubai) |
 | Lançamento | 2023 |
-| Preço no Brasil | **estimativa de R$ 200 a R$ 300** (100 ml), vinda de buscas no Google e **não verificada no Mercado Livre**. Veja [compras-mercado-livre.md](../analise/compras-mercado-livre.md). |
+| Preço no Brasil | **estimativa de R$ 200 a R$ 300** (100 ml), vinda de buscas no Google e **não verificada no Mercado Livre**. Veja [compras-mercado-livre.md](../analises/de-compras/compras-mercado-livre.md). |
 | Fragrantica | [Hawas Ice](https://www.fragrantica.com/perfume/Rasasi/Hawas-Ice-89050.html) · nota **4,39** com 9.367 votos |
 
 ## Pirâmide e acordes (Confirmado)

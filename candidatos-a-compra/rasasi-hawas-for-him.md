@@ -10,7 +10,7 @@
 |---|---|
 | Marca | Rasasi (árabe, Dubai), a mesma dos seus dois Hawas |
 | Lançamento | 2015 |
-| Preço no Brasil | **R$ 178,19 no Mercado Livre** (Rocha Importados, loja oficial, MercadoLíder Platinum, +50 mil vendas, frete grátis), em 07/11/2026. Cuidado: alguns anúncios baratos são do "Hawas for Him Malibu", outro perfume. Detalhes em [compras-mercado-livre.md](../analise/compras-mercado-livre.md). |
+| Preço no Brasil | **R$ 178,19 no Mercado Livre** (Rocha Importados, loja oficial, MercadoLíder Platinum, +50 mil vendas, frete grátis), em 07/11/2026. Cuidado: alguns anúncios baratos são do "Hawas for Him Malibu", outro perfume. Detalhes em [compras-mercado-livre.md](../analises/de-compras/compras-mercado-livre.md). |
 | Fragrantica | [Hawas for Him](https://www.fragrantica.com/perfume/Rasasi/Hawas-for-Him-46890.html) · nota **4,29** com 11.740 votos |
 
 ## Pirâmide e acordes (Confirmado)

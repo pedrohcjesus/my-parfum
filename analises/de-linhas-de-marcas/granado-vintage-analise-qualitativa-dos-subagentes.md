@@ -1,8 +1,8 @@
 # Granado Vintage: análise qualitativa das reviews (subagentes Haiku)
 
-*Gerado em 13/11/2026 por 5 subagentes Haiku, cada um lendo as reviews salvas em [dados/fragrantica/granado-vintage/](./). Texto dos subagentes, só reunido, sem edição.*
+*Gerado em 13/11/2026 por 5 subagentes Haiku, cada um lendo as reviews salvas em [dados/fragrantica/granado-vintage/](../../dados/fragrantica/granado-vintage/). Texto dos subagentes, só reunido, sem edição.*
 
-**Cuidados ao ler:** (1) as contagens positivas/neutras/negativas dos subagentes são a leitura deles e incluem reviews antigas coladas dentro de um texto (marcadas como "coladas"). Os números oficiais de reação estão em [analise/granado-linha-vintage.md](../../../analise/granado-linha-vintage.md). (2) A classificação é um julgamento do modelo, não dado do Fragrantica. (3) Em perfumes com 1 a 5 reviews, os itens são pouco confiáveis.
+**Cuidados ao ler:** (1) as contagens positivas/neutras/negativas dos subagentes são a leitura deles e incluem reviews antigas coladas dentro de um texto (marcadas como "coladas"). Os números oficiais de reação estão em [analises/de-linhas-de-marcas/granado-linha-vintage.md](granado-linha-vintage.md). (2) A classificação é um julgamento do modelo, não dado do Fragrantica. (3) Em perfumes com 1 a 5 reviews, os itens são pouco confiáveis.
 
 ## Grupo 1
 

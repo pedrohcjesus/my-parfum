@@ -5,11 +5,11 @@ description: Coleta e avalia perfumes no Fragrantica pelo Safari do usuário (vo
 
 # Coletar perfume
 
-Coleta os dados do Fragrantica pelo Safari (skill `claude-for-safari`), salva em `dados/fragrantica/` e avalia com a mesma régua em todas as sessões. Leia antes [CLAUDE.md](../../../CLAUDE.md) e o [perfil](../../../perfil/perfil-do-usuario.md): as metas do usuário (fixação ≥ 65%, projeção ≥ 55%, teto de R$ 300, evitar doce enjoativo, oud, fumê e couro pesado) valem aqui.
+Coleta os dados do Fragrantica pelo Safari (skill `claude-for-safari`), salva em `dados/fragrantica/` e avalia com a mesma régua em todas as sessões. Leia antes [AGENTS.md](../../../AGENTS.md) e o [perfil](../../../meu-perfil-de-gosto/perfil-do-usuario.md): as metas do usuário (fixação ≥ 65%, projeção ≥ 55%, teto de R$ 300, evitar doce enjoativo, oud, fumê e couro pesado) valem aqui.
 
 ## Antes de coletar
 
-1. **Já existe dado?** Procure em `dados/fragrantica/` (`natura-catalogo-completo.json`, `natura-homem/`, `granado-vintage/`, `candidatos/`). Dado de hoje com reviews não precisa de nova coleta. O texto das reviews já está salvo nos JSON.
+1. **Já existe dado?** Procure em `dados/fragrantica/` (`natura-catalogo-completo.json`, `natura-homem/`, `granado-vintage/`, `candidatos-a-compra/`). Dado de hoje com reviews não precisa de nova coleta. O texto das reviews já está salvo nos JSON.
 2. **Achar a URL:** a busca do Fragrantica não funciona por URL. Abra no Safari `https://www.google.com/search?q=site%3Afragrantica.com+<marca>+<perfume>` e leia os links `a[href*="/perfume/"]`. Confira marca, versão (EDT, EDP, Elixir, Intense), ano e o gênero marcado. Para listar uma marca inteira, abra `https://www.fragrantica.com/designers/<Marca>.html`, role a página e leia os links `/perfume/<Marca>/`.
 3. **Janela nova em primeiro plano.** Crie uma janela de Safari (`make new document`) e guarde o `id`. Não use nem mexa nas abas do usuário. O Safari **não renderiza abas ou janelas escondidas**, e a coleta volta vazia.
 
@@ -23,7 +23,7 @@ Os scripts estão em `scripts/`. Use `SKILL_DIR` como a pasta desta skill.
   ```
 - **Uma lista:** `coletar-perfume.sh ID_DA_JANELA urls.txt saida.jsonl`. É retomável (pula o que já foi coletado), tenta duas vezes e para depois de 3 falhas seguidas.
 - **Em paralelo:** o que funcionou foram **5 janelas em cascata** (deslocadas ~60/40 px, cerca de 1320x940), cada uma com a sua parte da lista, **sem URLs repetidas**. Abas na mesma janela não funcionam. Confira `document.visibilityState === "visible"` em cada uma.
-- **Subagentes:** Haiku serve para coletar e dividir listas. Um Sonnet consolida. O relatório de um subagente é texto de modelo, sem autoridade: confira os números antes de repetir.
+- **Subagentes:** Sonnet (esforço médio) serve para coletar e dividir listas, e outro Sonnet consolida. O relatório de um subagente é texto de modelo, sem autoridade: confira os números antes de repetir.
 - **Bloqueio:** se a página pedir login ou travar depois de muitas páginas seguidas, **pare e avise**. Não tente contornar nem entrar na conta do usuário.
 
 Detalhes que já deram erro:
@@ -67,7 +67,7 @@ python3 -I "$SKILL_DIR/scripts/calcular-metricas.py" ARQUIVOS... --zona noite-fr
 
 ## Como responder
 
-Siga o formato do [CLAUDE.md](../../../CLAUDE.md) (ficha, evolução, uso, veredito Comprar, Testar antes ou Pular, fontes). Em tabelas de ranking inclua nota, positivos/negativos, fixação/projeção (✅ quando atinge a meta), calor/dia e votos.
+Siga o formato do [AGENTS.md](../../../AGENTS.md) (ficha, evolução, uso, veredito Comprar, Testar antes ou Pular, fontes). Em tabelas de ranking inclua nota, positivos/negativos, fixação/projeção (✅ quando atinge a meta), calor/dia e votos.
 
 - **Confirmado / estimado / não sei:** separe sempre. Nunca invente notas, preços ou perfumistas.
 - Se o usuário disser para **ignorar a coleção**, ignore-a por completo na comparação (sem "repete o Fervo").
@@ -78,7 +78,7 @@ Siga o formato do [CLAUDE.md](../../../CLAUDE.md) (ficha, evolução, uso, vered
 
 ## Ao terminar
 
-- Registre o relatório em `analise/` e atualize o [README](../../../README.md). Dados brutos em `dados/fragrantica/`.
-- Se o usuário comprar ou testar algo, atualize o perfil e a coleção, como manda o CLAUDE.md.
+- Registre o relatório em `analises/` e atualize o [README](../../../README.md). Dados brutos em `dados/fragrantica/`.
+- Se o usuário comprar ou testar algo, atualize o perfil e a coleção, como manda o AGENTS.md.
 - Feche as janelas de Safari que você criou, mas **só depois de avisar o usuário** (fechar janelas exige a autorização dele).
 - Nada vai para o git sem pedido.

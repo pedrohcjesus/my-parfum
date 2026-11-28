@@ -1,6 +1,6 @@
 # Minha coleção
 
-Cinco perfumes. Para a análise completa, veja a [avaliação da coleção](../analise/avaliacao-da-colecao.md).
+Cinco perfumes. Para a análise completa, veja a [avaliação da coleção](../analises/da-colecao/avaliacao-da-colecao.md).
 
 | Perfume | Em uma frase | Clima | Horário | Ficha |
 |---|---|:-:|:-:|---|

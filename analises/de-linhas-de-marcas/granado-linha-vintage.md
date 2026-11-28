@@ -2,8 +2,8 @@
 
 *Dados coletados em 13/11/2026 na coleção "Vintage" da [Granado no Fragrantica](https://www.fragrantica.com/designers/Granado.html). É um retrato do dia: votos e reviews mudam com o tempo.*
 
-- **Dados brutos** (um JSON por perfume): [dados/fragrantica/granado-vintage/](../dados/fragrantica/granado-vintage/)
-- **Leitura qualitativa das reviews** (5 subagentes Haiku, 54 perfumes, texto integral): [analise-qualitativa-dos-subagentes.md](../dados/fragrantica/granado-vintage/analise-qualitativa-dos-subagentes.md)
+- **Dados brutos** (um JSON por perfume): [dados/fragrantica/granado-vintage/](../../dados/fragrantica/granado-vintage/)
+- **Leitura qualitativa das reviews** (5 subagentes Haiku, 54 perfumes, texto integral): [analise-qualitativa-dos-subagentes.md](granado-vintage-analise-qualitativa-dos-subagentes.md)
 - Mesmo método do levantamento da [linha Homem da Natura](natura-linha-homem.md).
 
 ## Escopo
@@ -122,5 +122,5 @@ Como em todos os critérios o dia e a noite se misturam, escolhi pelo que os vot
 ## Pendências
 
 - Pesquisar preço no Mercado Livre dos finalistas (Bossa, Boemia, Apotecário, Sarau, Époque Tropical), poucas buscas por vez.
-- Se um deles for ficha, criar em `candidatos/` seguindo o [método de classificação](../referencias/metodo-de-classificacao.md).
+- Se um deles for ficha, criar em `candidatos-a-compra/` seguindo o [método de classificação](../../metodo-e-fontes/metodo-de-classificacao.md).
 - Sarau e Boemia Extrato são de 2026 e têm poucos votos. Reavaliar em alguns meses.

@@ -11,7 +11,7 @@
 | Marca | Natura (Brasil), linha Kaiak |
 | Lançamento | 2018 |
 | Perfumistas | Verônica Kato e Natasha Côté |
-| Preço no Brasil | **estimativa de R$ 90 a R$ 120** (100 ml), vinda de buscas no Google e **não verificada no Mercado Livre**. Veja [compras-mercado-livre.md](../analise/compras-mercado-livre.md). |
+| Preço no Brasil | **estimativa de R$ 90 a R$ 120** (100 ml), vinda de buscas no Google e **não verificada no Mercado Livre**. Veja [compras-mercado-livre.md](../analises/de-compras/compras-mercado-livre.md). |
 | Fragrantica | [Kaiak Aero](https://www.fragrantica.com/perfume/Natura/Kaiak-Aero-48944.html) · nota **4,01** com 1.606 votos |
 
 ## Pirâmide e acordes (Confirmado)

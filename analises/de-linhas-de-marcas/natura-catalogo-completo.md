@@ -5,7 +5,7 @@
 ## 1. Resumo
 
 - Coletei **211 perfumes novos** da Natura (a lista tinha 214 páginas; 3 não têm nenhum dado e ficaram de fora) e juntei aos **29 da linha Homem**, já levantados antes: **240 perfumes**.
-- Para cada um calculei aprovação, rejeição, fixação, projeção, calor, dia, reviews e percentual de votos "masculino". Os dados brutos estão em [natura-catalogo-completo.json](../dados/fragrantica/natura-catalogo-completo.json) (os 211 novos) e em [natura-homem/](../dados/fragrantica/natura-homem/) (os 29 da linha Homem).
+- Para cada um calculei aprovação, rejeição, fixação, projeção, calor, dia, reviews e percentual de votos "masculino". Os dados brutos estão em [natura-catalogo-completo.json](../../dados/fragrantica/natura-catalogo-completo.json) (os 211 novos) e em [natura-homem/](../../dados/fragrantica/natura-homem/) (os 29 da linha Homem).
 - **Só 16 perfumes dos 240 atingem os dois mínimos (fixação ≥ 65% e projeção ≥ 55%), e a maioria tem perfil de frio ou oud/couro.** Entre os que você aceitaria (sem oud, couro, doce enjoativo, nem feminino) e com dados confiáveis, sobram **Kaiak Aero** (dia quente), **Essencial Intenso** (dia frio), **Essencial Palo Santo** (noite fria) e **Homem Evolut.io** (noite fria).
 - **Dia quente e noite quente continuam sendo a lacuna da Natura**: perfumes de calor duram pouco, e os fortes são de frio. O único que une calor, dia e alta fixação/projeção é o Kaiak Aero. Para a **noite quente, nenhum perfume atinge o desempenho pedido**; as duas escolhas são o menos ruim.
 - Limites: 7 perfumes sem nenhum voto, 120 com menos de 100 votos de reação (confiança baixa), e só 97 dos 240 passam de 150 votos. Reviews carregadas são poucas por perfume (só 8 têm 20 ou mais).
@@ -310,7 +310,7 @@ Entre os 240, ordenados pela soma de fixação e projeção, **só considerando 
 
 *Dados coletados em 13/11/2026 no [Fragrantica, página da Natura](https://www.fragrantica.com/designers/Natura.html). É um retrato do dia: votos e reviews mudam com o tempo.*
 
-Os dados brutos de cada perfume (votos, desempenho, acordes, texto das reviews e reação de cada autor) estão em [dados/fragrantica/natura-homem/](../dados/fragrantica/natura-homem/), um arquivo JSON por perfume.
+Os dados brutos de cada perfume (votos, desempenho, acordes, texto das reviews e reação de cada autor) estão em [dados/fragrantica/natura-homem/](../../dados/fragrantica/natura-homem/), um arquivo JSON por perfume.
 
 ### Como ler
 
@@ -379,8 +379,8 @@ Perfumes com menos de 100 votos de reação (Aurum, Nitro, Cor.Agio Elixir, Elem
 ### Pendências
 
 - Pesquisar preço no Mercado Livre dos 8 finalistas, poucas buscas por vez.
-- Criar a ficha em `candidatos/` de quem você escolher, seguindo o [método de classificação](../referencias/metodo-de-classificacao.md).
-- Os arquivos antigos [natura-homem-essence.json](../dados/fragrantica/candidatos/natura-homem-essence.json) e [natura-homem-tato.json](../dados/fragrantica/candidatos/natura-homem-tato.json) (coletados em 07/11/2026) continuam em . A coleta de hoje tem a reação de cada review, que os antigos não têm.
+- Criar a ficha em `candidatos-a-compra/` de quem você escolher, seguindo o [método de classificação](../../metodo-e-fontes/metodo-de-classificacao.md).
+- Os arquivos antigos [natura-homem-essence.json](../../dados/fragrantica/candidatos/natura-homem-essence.json) e [natura-homem-tato.json](../../dados/fragrantica/candidatos/natura-homem-tato.json) (coletados em 07/11/2026) continuam em . A coleta de hoje tem a reação de cada review, que os antigos não têm.
 
 ## 6. Tabela completa dos 211 perfumes novos (ordenados por votos de reação)
 
@@ -616,4 +616,4 @@ Os 29 da linha Homem estão na seção 5. "⚠" = menos de 100 votos de reação
 1. Conferir **preço e vendedor MercadoLíder** no Mercado Livre dos finalistas (Kaiak Aero, Ekos Pedra, Essencial Intenso, Essencial Masculino, Essencial Estilo, Homem Essence, Homem Evolut.io, Essencial Palo Santo), poucas buscas por vez, desconfiando de preço muito abaixo da mediana.
 2. Confirmar se Essencial Intenso e Essencial Masculino ainda são produzidos e qual versão está à venda.
 3. Testar na loja ou com amostra, principalmente Kaiak Aero (ovo/remédio na secagem), Ekos Pedra (fase de ervas) e Evolut.io (lado doce).
-4. Criar ficha em `candidatos/` do que você escolher, seguindo o [método de classificação](../referencias/metodo-de-classificacao.md).
+4. Criar ficha em `candidatos-a-compra/` do que você escolher, seguindo o [método de classificação](../../metodo-e-fontes/metodo-de-classificacao.md).

@@ -18,7 +18,7 @@
 | Marca | Khadlaj Perfumes (árabe, Dubai) |
 | Lançamento | 2025 |
 | Concentração | Eau de Parfum, segundo as lojas brasileiras (o Fragrantica não informa) |
-| Preço no Brasil | **R$ 246,90 no Mercado Livre** (BELOCOSMETICOSLTDA, MercadoLíder, +1.000 vendas, frete grátis), em 07/11/2026. Mediana dos anúncios: R$ 308. Detalhes em [compras-mercado-livre.md](../analise/compras-mercado-livre.md). |
+| Preço no Brasil | **R$ 246,90 no Mercado Livre** (BELOCOSMETICOSLTDA, MercadoLíder, +1.000 vendas, frete grátis), em 07/11/2026. Mediana dos anúncios: R$ 308. Detalhes em [compras-mercado-livre.md](../analises/de-compras/compras-mercado-livre.md). |
 | Fragrantica | [Shiyaaka Snow](https://www.fragrantica.com/perfume/Khadlaj-Perfumes/Shiyaaka-Snow-119252.html) · nota **3,92** com 1.393 votos (a menor do grupo) |
 
 ## Pirâmide e acordes (Confirmado)

@@ -1,6 +1,6 @@
 # Candidatos
 
-Perfumes que estou considerando comprar. Cada um ganha uma ficha aqui **depois** de passar pelo [filtro de próximas compras](../analise/proximas-compras.md). Quando eu compro, a ficha vai para [colecao/](../colecao/).
+Perfumes que estou considerando comprar. Cada um ganha uma ficha aqui **depois** de passar pelo [filtro de próximas compras](../analises/de-compras/proximas-compras.md). Quando eu compro, a ficha vai para [minha-colecao/](../minha-colecao/).
 
 ## Em avaliação (os 4 que escolhi)
 
@@ -11,7 +11,7 @@ Perfumes que estou considerando comprar. Cada um ganha uma ficha aqui **depois**
 | Natura Essencial Único | Testar antes (condicional) | [abrir](natura-essencial-unico.md) |
 | Khadlaj Shiyaaka Snow | **Comprar** (testado, durou e projetou bem na sua pele) | [abrir](khadlaj-shiyaaka-snow.md) |
 
-Recomendação, par ideal e cenário de comprar os 4 em [proximas-compras.md](../analise/proximas-compras.md#resultado-seus-4-perfumes).
+Recomendação, par ideal e cenário de comprar os 4 em [proximas-compras.md](../analises/de-compras/proximas-compras.md#resultado-seus-4-perfumes).
 
 ## Pesquisados pelo critério de alta fixação e projeção
 
@@ -28,17 +28,17 @@ Recomendação, par ideal e cenário de comprar os 4 em [proximas-compras.md](..
 | Rasasi Hawas for Him | Testar antes | [abrir](rasasi-hawas-for-him.md) |
 | Afnan 9PM | Pular | [abrir](afnan-9pm.md) |
 
-Outros sete (Eros, Sauvage, Wanted, Dylan Blue, Fakhar Black, Amber Oud Bleu, Turathi Blue) ficam só na [tabela](../analise/proximas-compras.md#noite-quente-o-que-a-busca-encontrou).
+Outros sete (Eros, Sauvage, Wanted, Dylan Blue, Fakhar Black, Amber Oud Bleu, Turathi Blue) ficam só na [tabela](../analises/de-compras/proximas-compras.md#noite-quente-o-que-a-busca-encontrou).
 
 ## Já triados (só acordes e votos, sem ficha)
 
-Os dados estão em [dados/fragrantica/candidatos/](../dados/fragrantica/candidatos/). A tabela comparativa está em [proximas-compras.md](../analise/proximas-compras.md#triagem-preliminar-8-perfumes-de-exemplo).
+Os dados estão em [dados/fragrantica/candidatos/](../dados/fragrantica/candidatos/). A tabela comparativa está em [proximas-compras.md](../analises/de-compras/proximas-compras.md#triagem-preliminar-8-perfumes-de-exemplo).
 
 Afnan Turathi Blue · Azzaro Pour Homme · Lattafa Asad · Montblanc Explorer · Nautica Voyage · Rabanne Invictus · Versace Dylan Blue
 
 ## Modelo de ficha
 
-Copie a estrutura de qualquer ficha em [colecao/](../colecao/) e acrescente, no fim, estas duas seções:
+Copie a estrutura de qualquer ficha em [minha-colecao/](../minha-colecao/) e acrescente, no fim, estas duas seções:
 
 ```markdown
 ## Comparação com a minha coleção

@@ -2,7 +2,7 @@
 
 *Dados coletados em 13/11/2026 no [Fragrantica, página da Natura](https://www.fragrantica.com/designers/Natura.html). É um retrato do dia: votos e reviews mudam com o tempo.*
 
-Os dados brutos de cada perfume (votos, desempenho, acordes, texto das reviews e reação de cada autor) estão em [dados/fragrantica/natura-homem/](../dados/fragrantica/natura-homem/), um arquivo JSON por perfume.
+Os dados brutos de cada perfume (votos, desempenho, acordes, texto das reviews e reação de cada autor) estão em [dados/fragrantica/natura-homem/](../../dados/fragrantica/natura-homem/), um arquivo JSON por perfume.
 
 ## Como ler
 
@@ -71,5 +71,5 @@ Perfumes com menos de 100 votos de reação (Aurum, Nitro, Cor.Agio Elixir, Elem
 ## Pendências
 
 - Pesquisar preço no Mercado Livre dos 8 finalistas, poucas buscas por vez.
-- Criar a ficha em `candidatos/` de quem você escolher, seguindo o [método de classificação](../referencias/metodo-de-classificacao.md).
-- Os arquivos antigos [natura-homem-essence.json](../dados/fragrantica/candidatos/natura-homem-essence.json) e [natura-homem-tato.json](../dados/fragrantica/candidatos/natura-homem-tato.json) (coletados em 07/11/2026) continuam em . A coleta de hoje tem a reação de cada review, que os antigos não têm.
+- Criar a ficha em `candidatos-a-compra/` de quem você escolher, seguindo o [método de classificação](../../metodo-e-fontes/metodo-de-classificacao.md).
+- Os arquivos antigos [natura-homem-essence.json](../../dados/fragrantica/candidatos/natura-homem-essence.json) e [natura-homem-tato.json](../../dados/fragrantica/candidatos/natura-homem-tato.json) (coletados em 07/11/2026) continuam em . A coleta de hoje tem a reação de cada review, que os antigos não têm.

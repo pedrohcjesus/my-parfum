@@ -1,0 +1,53 @@
+# .graphifyignore — what the graph never reads in this project (gitignore syntax; scan root = the project folder).
+# Graphify already skips .git, .venv, node_modules, build outputs, .env and key files. This adds the workspace rules:
+# no data, no recordings, no chart images, no secrets, no protected or embargoed data. Copy to projects/<folder>/.graphifyignore
+# and append the project's own paths below the marked line.
+
+# Secrets and personal identifiers (rule R-0005)
+senhas/
+**/senhas/
+**/*-nao-versionar/
+**/.env*
+**/*.pem
+**/*.key
+*.csv
+*credentials*
+*.toml.local
+oraculo.toml
+**/oraculo.toml
+**/.claude/settings.local.json
+
+# Data, recordings and generated outputs
+data/
+dados/
+**/data/
+**/dados/
+*.parquet
+*.jsonl
+*.sqlite
+*.db
+*.log
+**/.superpowers/
+graphify-out/
+
+# Media and images (charts, screenshots, scans): not worth the semantic pass
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.svg
+*.mp4
+*.mov
+*.m4a
+*.wav
+*.mp3
+
+# Archives and copies
+arquivo-historico/
+arquivo-morto/
+*.zip
+
+# ---- project-specific paths below ----
+# Collected Fragrantica JSON (124 files, expensive and no gain) is already excluded by dados/; the folder below is the tool folder.
+.superpowers/

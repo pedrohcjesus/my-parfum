@@ -11,7 +11,7 @@
 | Marca | Afnan (árabe, Dubai) |
 | Lançamento | 2024 |
 | Perfumista | Imran Fazlani |
-| Preço no Brasil | **estimativa de R$ 315 a R$ 570** (100 ml), do Google e **não verificada no Mercado Livre**. Veja [compras-mercado-livre.md](../analise/compras-mercado-livre.md). |
+| Preço no Brasil | **estimativa de R$ 315 a R$ 570** (100 ml), do Google e **não verificada no Mercado Livre**. Veja [compras-mercado-livre.md](../analises/de-compras/compras-mercado-livre.md). |
 | Fragrantica | [Supremacy Collector's Edition](https://www.fragrantica.com/perfume/Afnan/Supremacy-Collector-s-Edition-Pour-Homme-98689.html) · nota **4,49** com 11.360 votos |
 
 ## Pirâmide e acordes (Confirmado)

@@ -74,4 +74,4 @@ Kilian **Angels' Share** (253) · Lattafa **Khamrah** (111) · In the Box **Swee
 
 ## Papel na coleção
 
-É a **única peça fora do eixo cítrico-aromático**: similaridade de só 0,41 a 0,47 com os outros (ver [avaliação](../analise/avaliacao-da-colecao.md)). Cobre o frio e a noite, mas com um perfil bem específico (gourmand-boozy). Você disse que gosta dele, mas que é **doce no limite**. Por isso o próximo perfume de frio deve ser mais seco.
+É a **única peça fora do eixo cítrico-aromático**: similaridade de só 0,41 a 0,47 com os outros (ver [avaliação](../analises/da-colecao/avaliacao-da-colecao.md)). Cobre o frio e a noite, mas com um perfil bem específico (gourmand-boozy). Você disse que gosta dele, mas que é **doce no limite**. Por isso o próximo perfume de frio deve ser mais seco.

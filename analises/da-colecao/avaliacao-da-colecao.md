@@ -1,6 +1,6 @@
 # Avaliação da coleção
 
-*Dados do Fragrantica coletados em 07/11/2026. Veja as [fichas individuais](../colecao/) e o [método](../referencias/metodo-de-classificacao.md).*
+*Dados do Fragrantica coletados em 07/11/2026. Veja as [fichas individuais](../../minha-colecao/) e o [método](../../metodo-e-fontes/metodo-de-classificacao.md).*
 
 ## Veredito
 
@@ -18,11 +18,11 @@ Porcentagens calculadas a partir dos votos do Fragrantica (calor = primavera + v
 
 | Perfume | Família | Calor / Frio | Dia / Noite | Fixação | Projeção | Aprovação* |
 |---|---|:-:|:-:|---|---|:-:|
-| [Hawas Verde](../colecao/hawas-verde.md) | Cítrico-verde-aromático | **87** / 13 | **86** / 14 | 6–10h | moderada–forte | 83% |
-| [Hawas Black](../colecao/hawas-black.md) | Amadeirado-musgoso (chipre frutado) | 51 / 49 | 51 / 49 | 10h+ | forte–enorme | 80% |
-| [Zaad Expedition](../colecao/zaad-expedition.md) | Amadeirado-aromático fresco | **69** / 31 | **69** / 31 | 6–10h | moderada | 83% |
-| [Fervo Intenso](../colecao/fervo-intenso.md) | Gourmand-especiado (cacau, cachaça) | 13 / **87** | 18 / **82** | 6–10h | moderada | 88% |
-| [Rosmarino Phebo](../colecao/rosmarino-phebo.md) | Aromático-cítrico (colônia) | **78** / 22 | **85** / 15 | até 3h | íntima | 88% |
+| [Hawas Verde](../../minha-colecao/hawas-verde.md) | Cítrico-verde-aromático | **87** / 13 | **86** / 14 | 6–10h | moderada–forte | 83% |
+| [Hawas Black](../../minha-colecao/hawas-black.md) | Amadeirado-musgoso (chipre frutado) | 51 / 49 | 51 / 49 | 10h+ | forte–enorme | 80% |
+| [Zaad Expedition](../../minha-colecao/zaad-expedition.md) | Amadeirado-aromático fresco | **69** / 31 | **69** / 31 | 6–10h | moderada | 83% |
+| [Fervo Intenso](../../minha-colecao/fervo-intenso.md) | Gourmand-especiado (cacau, cachaça) | 13 / **87** | 18 / **82** | 6–10h | moderada | 88% |
+| [Rosmarino Phebo](../../minha-colecao/rosmarino-phebo.md) | Aromático-cítrico (colônia) | **78** / 22 | **85** / 15 | até 3h | íntima | 88% |
 
 \* Aprovação = "amei" + "gostei" entre todas as reações. Rosmarino tem poucos votos (77), então é só indício.
 
@@ -54,7 +54,7 @@ Isso é uma comparação **de acordes**. Dois perfumes podem ter acordes parecid
 
 ## Cobertura por ocasião
 
-Usando as ocasiões que você listou no [perfil](../perfil/perfil-do-usuario.md). **Estimado:** é minha leitura dos dados, não uma regra.
+Usando as ocasiões que você listou no [perfil](../../meu-perfil-de-gosto/perfil-do-usuario.md). **Estimado:** é minha leitura dos dados, não uma regra.
 
 | Ocasião | Melhor opção hoje | Em dia quente | Em dia frio |
 |---|---|---|---|
@@ -88,4 +88,4 @@ Usando as ocasiões que você listou no [perfil](../perfil/perfil-do-usuario.md)
 
 ## Próximo passo
 
-Veja os [candidatos para as duas compras](proximas-compras.md).
+Veja os [candidatos para as duas compras](../de-compras/proximas-compras.md).

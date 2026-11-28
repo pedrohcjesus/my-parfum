@@ -78,4 +78,4 @@ Phebo **Limão Siciliano** (12 a 13) · We Pink **Heaven Blue** (4 a 5) · Phebo
 
 ## Papel na coleção
 
-É o **"banho em frasco"**: o mais leve e simples. Mas é o mais parecido com o Hawas Verde e o Zaad (similaridade de 0,73 a 0,74). Ver [avaliação](../analise/avaliacao-da-colecao.md).
+É o **"banho em frasco"**: o mais leve e simples. Mas é o mais parecido com o Hawas Verde e o Zaad (similaridade de 0,73 a 0,74). Ver [avaliação](../analises/da-colecao/avaliacao-da-colecao.md).

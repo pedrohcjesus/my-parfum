@@ -77,4 +77,4 @@ Zaad **Infinity** (33) · Zaad **Expedition Splash** (33) · Creed **Aventus Col
 
 ## Papel na coleção
 
-É o perfume **coringa de dia**. Mas é o mais redundante em relação ao Hawas Verde e ao Rosmarino (ver [avaliação](../analise/avaliacao-da-colecao.md)).
+É o perfume **coringa de dia**. Mas é o mais redundante em relação ao Hawas Verde e ao Rosmarino (ver [avaliação](../analises/da-colecao/avaliacao-da-colecao.md)).

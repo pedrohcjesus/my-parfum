@@ -11,7 +11,7 @@
 | Marca | Natura (Brasil), linha Essencial (versão masculina) |
 | Lançamento | 2022 |
 | Perfumistas | Verônica Kato e Antoine Maisondieu |
-| Preço no Brasil | **cerca de R$ 172 a R$ 175 no Mercado Livre** (frasco de **90 ml**, vendedor não verificado), em 07/11/2026. Natura: R$ 258,32. Detalhes em [compras-mercado-livre.md](../analise/compras-mercado-livre.md). |
+| Preço no Brasil | **cerca de R$ 172 a R$ 175 no Mercado Livre** (frasco de **90 ml**, vendedor não verificado), em 07/11/2026. Natura: R$ 258,32. Detalhes em [compras-mercado-livre.md](../analises/de-compras/compras-mercado-livre.md). |
 | Fragrantica | [Essencial Único](https://www.fragrantica.com/perfume/Natura/Essencial-Unico-72417.html) · nota **4,45** com 1.861 votos |
 
 Existe também uma versão feminina com o mesmo nome. Esta ficha é da **masculina** (2022).
