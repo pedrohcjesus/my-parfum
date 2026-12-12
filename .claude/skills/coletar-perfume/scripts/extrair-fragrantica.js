@@ -16,12 +16,23 @@
   const textoReviews = inicioReviews >= 0 ? texto.slice(inicioReviews + 19) : '';
   const fim = textoReviews.search(/\n(Most Popular Positive Reviews|Join Our Fragrance Community)/);
   const corpo = fim >= 0 ? textoReviews.slice(0, fim) : textoReviews;
-  const reviews = corpo.split(/\n\s*share\s*\n/).map(b => b.trim()).filter(b => b.length > 0).map(b => {
+  const reviewsDoTexto = corpo.split(/\n\s*share\s*\n/).map(b => b.trim()).filter(b => b.length > 0).map(b => {
     const linhas = b.split('\n').map(x => x.trim());
     const reacao = linhas.find(x => /^(love|like|ok|dislike|hate)$/.test(x)) || null;
     const indiceData = linhas.findIndex(x => /^\d\d\/\d\d\/\d\d \d\d:\d\d$/.test(x));
     return { reacao, autor: indiceData > 0 ? linhas[indiceData - 1] : null, data: indiceData >= 0 ? linhas[indiceData] : null, texto: indiceData >= 0 ? linhas.slice(indiceData + 1).join(' ').trim() : linhas.join(' ') };
   }).filter(r => r.data);
+  // Aba escondida: o Safari não "desenha" os cartões de review e o innerText vem vazio; lendo a estrutura funciona nos dois casos.
+  const limpar = s => (s || '').replace(/\s+/g, ' ').trim();
+  let cartoes = [...document.querySelectorAll('#all-reviews [itemprop="review"]')];
+  if (!cartoes.length) cartoes = [...new Map([...document.querySelectorAll('[itemprop="review"]')].map(c => [c.id, c])).values()];
+  const reviewsDaEstrutura = cartoes.map(c => ({
+    reacao: [...c.querySelectorAll('span.rounded-full')].map(s => limpar(s.textContent)).find(x => /^(love|like|ok|dislike|hate)$/.test(x)) || null,
+    autor: c.querySelector('meta[itemprop="name"]')?.getAttribute('content') || null,
+    data: (c.textContent.match(/\d\d\/\d\d\/\d\d \d\d:\d\d/) || [null])[0],
+    texto: limpar(c.querySelector('[itemprop="reviewBody"]')?.textContent)
+  })).filter(r => r.data && r.texto);
+  const reviews = reviewsDaEstrutura.length ? reviewsDaEstrutura : reviewsDoTexto;
   const prosContras = secao('What People Say', 'Fragram Photos');
   return JSON.stringify({
     titulo: document.title, url: location.href,
